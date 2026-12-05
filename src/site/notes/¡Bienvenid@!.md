@@ -6,9 +6,9 @@
 
 #### *Matemática*
 
-[[MATEMÁTICA/logs/Logs\|Logs diarios]]
+[[MATEMÁTICA/LOGS/Logs\|Logs diarios]]
 [[MATEMÁTICA/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]
-[[MATEMÁTICA/aPUNTES/Apuntes\|Apuntes]]
+[[MATEMÁTICA/APUNTES/Apuntes\|Apuntes]]
 
 
 
