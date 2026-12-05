@@ -90,23 +90,22 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     {% include "components/excalidrawScript.njk" %}
 
 <script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="/_vercel/insights/script.js"></script>
-
-<script>
   document.addEventListener("DOMContentLoaded", function() {
-    const sidebar = document.querySelector(".sidebar") || document.querySelector(".toc") || document.querySelector("aside");
-    if (!sidebar) return;
+    const contenedor = document.querySelector(".sidebar-container") || document.querySelector(".toc") || document.querySelector(".sidebar");
+    if (!contenedor) return;
+
+    if (contenedor.classList.contains("sidebar")) {
+      contenedor.style.flexDirection = "column";
+    }
 
     const calWrapper = document.createElement("div");
     calWrapper.id = "mini-calendario";
-    calWrapper.style.cssText = "margin-top: 20px; padding: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid #2a2a2a; border-radius: 10px; font-family: inherit; max-width: 260px;";
+    calWrapper.style.cssText = "margin-top: 20px; padding: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid #2a2a2a; border-radius: 10px; font-family: inherit; width: 100%; box-sizing: border-box;";
     calWrapper.innerHTML = `
       <div id="cal-mes" style="text-align: center; font-weight: bold; margin-bottom: 10px; text-transform: capitalize; color: #e2e8f0; font-size: 0.95em;"></div>
       <div id="cal-grid" style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; font-size: 0.8em;"></div>
     `;
-    sidebar.appendChild(calWrapper);
+    contenedor.appendChild(calWrapper);
 
     const hoy = new Date();
     const anio = hoy.getFullYear();
@@ -150,6 +149,7 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     }
   });
 </script>
+
 
 
   </body>
