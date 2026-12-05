@@ -46,7 +46,26 @@ body[data-page="home"] .content {
   margin-top: 0 !important;
 }
 
+/* Pone el logo pequeño a la izquierda del nombre del sitio */
+.filetree-sidebar h1 a,
+.navbar-inner a.navbar-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px;
+}
 
+.filetree-sidebar h1 a::before,
+.navbar-inner a.navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background-image: url("/images/favicon.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  flex-shrink: 0;
+}
 
 
     //  background-color: white;
