@@ -22,6 +22,17 @@ body {
   height: 100%;
 }
 
+body.title-note-icon .cm-s-obsidian > header > h1,
+.content > h1:first-child {
+  display: none !important;
+}
+
+.content {
+  padding-top: 15px !important;
+  margin-top: 0 !important;
+}
+
+
     //  background-color: white;
     //  .content {
     //   font-size: 14px;
