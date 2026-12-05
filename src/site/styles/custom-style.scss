@@ -7,6 +7,21 @@ body {
     display: none !important;
 }
 
+    .content:has(.callout) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.content > :not(.callout) {
+  grid-column: 1 / -1;
+}
+
+.callout {
+  margin: 0 !important;
+  height: 100%;
+}
+
     //  background-color: white;
     //  .content {
     //   font-size: 14px;
