@@ -13,7 +13,6 @@
 
 <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style="display:none;" onload="let n = localStorage.getItem('dg_nombre'); if(!n){ n = prompt('¡Bienvenido! ¿Cómo te llamas?'); if(n && n.trim() !== ''){ localStorage.setItem('dg_nombre', n.trim()); } } if(n && n.trim() !== ''){ document.getElementById('nombre-usuario').innerText = n.trim(); }" />
 
-
 #### Aquí podrás ver los apuntes, logs diarios, ejercicios, actividades, etc, a diario de Segundo Año Sección C.
 
 
