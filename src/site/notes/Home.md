@@ -21,58 +21,6 @@
 
 ¡Feliz Finde!
 
-# <span style="color: #3b82f6;">Matemática</span>
-
-**[[MATEMÁTICA/LOGS/Logs\|Logs Diarios]]**
-**[[MATEMÁTICA/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[MATEMÁTICA/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #a855f7;">Castellano</span>
-
-**[[CASTELLANO/LOGS/Logs\|Logs Diarios]]**
-**[[CASTELLANO/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[CASTELLANO/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #f97316;">Geografía, Historia y Ciudadanía</span>
-
-**[[GHC/LOGS/Logs\|Logs Diarios]]**
-**[[GHC/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[GHC/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #10b981;">Ciencias Naturales</span> 
-
-**[[CIENCIAS NATURALES/LOGS/Logs\|Logs Diarios]]**
-**[[CIENCIAS NATURALES/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[CIENCIAS NATURALES/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #ec4899;">Arte y Patrimonio</span> 
-
-**[[ARTE Y PATRIMONIO/LOGS/Logs\|Logs Diarios]]**
-**[[ARTE Y PATRIMONIO/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[ARTE Y PATRIMONIO/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #06b6d4;">Comunicación Audiovisual</span> 
-
-**[[COMUNICACIÓN AUDIOVISUAL/LOGS/Logs\|Logs Diarios]]**
-**[[COMUNICACIÓN AUDIOVISUAL/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[COMUNICACIÓN AUDIOVISUAL/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #eab308;">Taller de Lectura</span>
-
-**[[TALLER DE LECTURA/LOGS/Logs\|Logs Diarios]]**
-**[[TALLER DE LECTURA/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[TALLER DE LECTURA/APUNTES/Apuntes\|Apuntes]]**
-
-# <span style="color: #ef4444;">Inglés</span>
-
-**[[INGLÉS/LOGS/Logs\|Logs Diarios]]**
-**[[INGLÉS/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-**[[INGLÉS/APUNTES/Apuntes\|Apuntes]]**
-
-
-
-
-
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 20px;">
 
