@@ -7,7 +7,7 @@
 # **Hoy**
 
 ¡Feliz Finde!
-#### *==🔵Matemática==*
+#### > [!info] *Matemática*
 
 [[MATEMÁTICA/LOGS/Logs\|Logs diarios]]
 [[MATEMÁTICA/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]
