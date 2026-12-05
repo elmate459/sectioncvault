@@ -46,20 +46,23 @@ body[data-page="home"] .content {
   margin-top: 0 !important;
 }
 
-/* Oculta el logo grande y pone el cubo pequeño + texto */
-.filetree-sidebar a[href="/"] img,
+/* Oculta el logo grande y pone el cubo pequeño + texto SOLO arriba */
+.filetree-sidebar > a[href="/"] img,
+.filetree-sidebar > div:first-child a[href="/"] img,
 nav a[href="/"] img {
   display: none !important;
 }
 
-.filetree-sidebar a[href="/"],
+.filetree-sidebar > a[href="/"],
+.filetree-sidebar > div:first-child a[href="/"],
 nav a[href="/"] {
   display: inline-flex !important;
   align-items: center !important;
   gap: 10px;
 }
 
-.filetree-sidebar a[href="/"]::before,
+.filetree-sidebar > a[href="/"]::before,
+.filetree-sidebar > div:first-child a[href="/"]::before,
 nav a[href="/"]::before {
   content: "";
   display: inline-block;
@@ -72,15 +75,15 @@ nav a[href="/"]::before {
   flex-shrink: 0;
 }
 
-.filetree-sidebar a[href="/"]::after,
+.filetree-sidebar > a[href="/"]::after,
+.filetree-sidebar > div:first-child a[href="/"]::after,
 nav a[href="/"]::after {
-  content: "Section C Vault";
+  content: "Section C VAULT";
   font-weight: 800;
   font-size: 1.15rem;
   color: #ffffff;
   letter-spacing: 0.5px;
 }
-
 
     //  background-color: white;
     //  .content {
