@@ -46,7 +46,12 @@ body[data-page="home"] .content {
   margin-top: 0 !important;
 }
 
-/* Pone el cubo a la izquierda de Section C VAULT */
+/* Oculta el logo grande y pone el cubo pequeño + texto */
+.filetree-sidebar a[href="/"] img,
+nav a[href="/"] img {
+  display: none !important;
+}
+
 .filetree-sidebar a[href="/"],
 nav a[href="/"] {
   display: inline-flex !important;
@@ -65,6 +70,15 @@ nav a[href="/"]::before {
   background-repeat: no-repeat;
   background-position: center;
   flex-shrink: 0;
+}
+
+.filetree-sidebar a[href="/"]::after,
+nav a[href="/"]::after {
+  content: "Section C Vault";
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #ffffff;
+  letter-spacing: 0.5px;
 }
 
 
