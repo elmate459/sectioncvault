@@ -2,8 +2,11 @@
 {"dg-publish":true,"permalink":"/bienvenid/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-#### Aquí podrás ver los apuntes, logs diarios, ejercicios, actividades, etc, a diario de la sección C.
+#### Aquí podrás ver los apuntes, logs diarios, ejercicios, actividades, etc, a diario de la sección C. 
 
+# **Hoy**
+
+¡Feliz Finde!
 #### *Matemática*
 
 [[MATEMÁTICA/LOGS/Logs\|Logs diarios]]
