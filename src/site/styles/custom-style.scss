@@ -85,6 +85,14 @@ nav a[href="/"]::after {
   letter-spacing: 0.5px;
 }
 
+/* Quita el cubo y el texto duplicado en el enlace "Home" de la lista de carpetas */
+.notelink a[href="/"]::before,
+.notelink a[href="/"]::after,
+.folder a[href="/"]::before,
+.folder a[href="/"]::after {
+  content: none !important;
+  display: none !important;
+}
     //  background-color: white;
     //  .content {
     //   font-size: 14px;
