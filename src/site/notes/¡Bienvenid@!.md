@@ -14,6 +14,16 @@
 [[MATEMÁTICA/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]
 [[MATEMÁTICA/APUNTES/Apuntes\|Apuntes]]
 
+#### <span style="color: #a855f7;">Castellano</span>
+
+[[CASTELLANO/LOGS/Logs\|Logs diarios]]
+[[CASTELLANO/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]
+[[CASTELLANO/APUNTES/Apuntes\|Apuntes]]
+
+
+
+
+
 
 
 
