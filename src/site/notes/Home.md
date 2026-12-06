@@ -49,7 +49,7 @@
 > [!abstract] Comunicación Audiovisual
 > - **[[COMUNICACIÓN AUDIOVISUAL/LOGS/Logs\|Logs Diarios]]**
 > - **[[COMUNICACIÓN AUDIOVISUAL/ACTIVIDADES Y EJERCICIOS/Actividades y Ejercicios\|Actividades y Ejercicios]]**
-> - **[[COMUNICACIÓN AUDIOVISUAL/APUNTES/Apuntes\|Apuntes]]**
+> - **[[COMUNICACIÓN AUDIOVISUAL/APUNTES/Apuntes Menu\|Apuntes Menu]]**
 
 > [!note] Taller de Lectura
 > - **[[TALLER DE LECTURA/LOGS/Logs\|Logs Diarios]]**
